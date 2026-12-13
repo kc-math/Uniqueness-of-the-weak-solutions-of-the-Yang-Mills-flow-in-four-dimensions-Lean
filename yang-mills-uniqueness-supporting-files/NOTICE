@@ -1,0 +1,62 @@
+Third-party source attribution
+
+The following modules adapt definitions and proof arguments from the
+OpenAI-YM-20261028 source distribution by yang-mills-group:
+
+  Geometry/ClosedMatrixGroup.lean: YM/Gauge/MatrixGroup.lean and Lie.lean
+  Geometry/ClosedMatrixLie.lean: YM/Gauge/Lie.lean
+  Geometry/ClosedGroupSlice.lean: YM/Gauge/Chart.lean
+  Geometry/ClosedGroupChart.lean: YM/Gauge/Chart.lean
+  Geometry/ClosedGroupPoints.lean: YM/Gauge/MatrixGroup.lean
+  Geometry/ClosedGroupNearest.lean: YM/Gauge/Nearest.lean
+
+Local paths above are relative to YangMillsUniqueness/.
+Source repository: https://github.com/yang-mills-group/OpenAI-YM-20261028
+Revision: 3456e5e75cf8d4cd558955a5c7638fba2d68f464
+
+The source is distributed under the Apache License, Version 2.0. A copy
+is included in third_party_licenses/OpenAI-YM-Apache-2.0.txt.
+The port changes complex unitary matrices to this project's real
+Frobenius MatrixFiber, uses actual closed orthogonal subsets and their
+point groups, uses the Lie subspace itself as coordinates, ports the
+exponential and derivative APIs to Lean 4.24.0, and adds local tangent
+and full-orthogonal compatibility results.
+
+Exact source and adapted-file hashes are in REUSE_PROVENANCE.json.
+The new ambient projection extension, weak chain rule, weak tangency
+and full weak Coulomb applications are described in OPENAI_YM_REUSE.md.
+The upstream NOTICE gives separate credits for other upstream modules;
+those modules have not been copied into this project.
+
+Mathlib interval Lebesgue differentiation proof adaptation
+
+  Analysis/BochnerPrimitiveDerivative.lean adapts the scalar interval
+  proof from Mathlib/MeasureTheory/Integral/IntervalIntegral/
+  LebesgueDifferentiationThm.lean to complete real normed spaces.
+  Copyright (c) 2025 Yizheng Zhu. All rights reserved.
+  Original author: Yizheng Zhu.
+  Mathlib revision: f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+  License: Apache-2.0, preserved in
+  third_party_licenses/Mathlib-Apache-2.0.txt.
+  The local primitive corollary identifies the constructed L2 velocity
+  with the actual almost-everywhere strong derivative.
+The modules under YangMillsUniqueness/Reuse/Carleson/ adapt the 24-file
+dependency closure of real interpolation and weak Calderon--Zygmund
+theorems from the Carleson formalization:
+
+  https://github.com/fpvandoorn/carleson
+  revision 5441a784bb4919642e8eb6c56b6af3b21cffd3f5
+
+Original copyright and author notices are retained in the source files.
+The source is distributed under the Apache License, Version 2.0; the
+unchanged license is included in third_party_licenses/Carleson-Apache-2.0.txt.
+The port rewrites local imports, retains the original definition namespaces,
+removes linter suppressions, replaces unsafe tactic-rule annotations with
+safe forward rules or an explicit proof, renames unused parameters, and
+increases the interpolation proof's elaboration heartbeat allowance.
+The covering partition uses an explicit well-founded fixpoint and a
+proved unfolding equation, replacing the equation compiler's generated
+unsafe recursive helper. The audit rules are unchanged.
+REUSE_PROVENANCE.json lists every original and adapted source hash.
+These general proofs do not supply a Neumann kernel or boundary estimate.
+

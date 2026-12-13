@@ -1,0 +1,4 @@
+import YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness
+set_option maxSynthPendingDepth 2
+set_option autoImplicit false
+set_option warningAsError true

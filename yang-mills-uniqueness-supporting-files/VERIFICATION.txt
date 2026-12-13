@@ -1,0 +1,9 @@
+Lean 4.35.0: complete cleaned project build PASS
+Mathlib: 56a005855ea17e0b0958f73ec801ae140b0a1679
+Source files: 1405; dependency modules: 1404
+Project declarations audited: 43362; private declarations: 7492
+Allowed axioms only: propext, Classical.choice, Quot.sound
+Endpoint type/assumption review: PASS
+Source and configuration/compiler/dependency snapshots: unchanged
+Original Lean 4.24 sources and final endpoint source: preserved
+Scope: restricted original coefficient/source/particular-trace pre-singular uniqueness; see README.md and VERIFICATION.json.

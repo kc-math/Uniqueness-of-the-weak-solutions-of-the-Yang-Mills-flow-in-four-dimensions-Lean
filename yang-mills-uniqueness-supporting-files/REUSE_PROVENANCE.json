@@ -1,0 +1,288 @@
+{
+  "snapshot_date": "2026-11-13",
+  "openai_yang_mills_release": {
+    "repository": "https://github.com/yang-mills-group/OpenAI-YM-20261028",
+    "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "source_toolchain": "leanprover/lean4:v4.32.0",
+    "source_mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "local_toolchain_unchanged": "leanprover/lean4:v4.24.0",
+    "local_mathlib_commit_unchanged": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "source_license": "Apache-2.0",
+    "license_copy": "third_party_licenses/OpenAI-YM-Apache-2.0.txt",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source_notice_sha256": "b715838cdac0d68bab8d23f9bcc1d073fb36cbe1dbeed06585e5e5541587e09a",
+    "source_snapshot_check": "All 9485 downloaded reference files matched the pinned Git tree blobs, including 9477 Lean files. The reference snapshot is outside the project import tree.",
+    "modules": [
+      {
+        "path": "YangMillsUniqueness/Geometry/ClosedMatrixGroup.lean",
+        "adapted_sha256": "d5370da8ca77b82fa1b012921ebce733308098edb9a1687f95fe94eea53c098b",
+        "sources": [
+          {
+            "path": "YM/Gauge/MatrixGroup.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/MatrixGroup.lean",
+            "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8"
+          },
+          {
+            "path": "YM/Gauge/Lie.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Lie.lean",
+            "sha256": "800d00fc9afb8f5bd4591a55dd3664454074802f183dffbc7002169672dd54c4"
+          }
+        ],
+        "method": "Adapted to real MatrixFiber and closed orthogonal subsets; real exponential and derivative APIs ported to Lean 4.24.0; local tangent and compatibility corollaries added."
+      },
+      {
+        "path": "YangMillsUniqueness/Geometry/ClosedMatrixLie.lean",
+        "adapted_sha256": "7c0a724cb8f0ff6453480c61b657739933a324b2e52bde40c2225481f571e3ca",
+        "sources": [
+          {
+            "path": "YM/Gauge/Lie.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Lie.lean",
+            "sha256": "800d00fc9afb8f5bd4591a55dd3664454074802f183dffbc7002169672dd54c4"
+          }
+        ],
+        "method": "Adapted to real MatrixFiber and closed orthogonal subsets; real exponential and derivative APIs ported to Lean 4.24.0; local tangent and compatibility corollaries added."
+      },
+      {
+        "path": "YangMillsUniqueness/Geometry/ClosedGroupSlice.lean",
+        "adapted_sha256": "69dd749511d24742b35ffe46331527769a161caaa27830cab37ad9b474b28b25",
+        "sources": [
+          {
+            "path": "YM/Gauge/Chart.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Chart.lean",
+            "sha256": "29bd3844ae1c7fdc219eb1be045001cd418c34ec408b19d9c2ff1498ecd028a1"
+          }
+        ],
+        "method": "Adapted to real MatrixFiber, actual closed orthogonal group points, Lie-subspace coordinates and Lean 4.24.0 APIs. The slice, inverse identities, nearest-point uniqueness and tangent derivative are proved locally."
+      },
+      {
+        "path": "YangMillsUniqueness/Geometry/ClosedGroupChart.lean",
+        "adapted_sha256": "9fa49d5e9b28b2efa1e6744c421dafb4da5488841d7a368c8a3f4809bd083945",
+        "sources": [
+          {
+            "path": "YM/Gauge/Chart.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Chart.lean",
+            "sha256": "29bd3844ae1c7fdc219eb1be045001cd418c34ec408b19d9c2ff1498ecd028a1"
+          }
+        ],
+        "method": "Adapted to real MatrixFiber, actual closed orthogonal group points, Lie-subspace coordinates and Lean 4.24.0 APIs. The slice, inverse identities, nearest-point uniqueness and tangent derivative are proved locally."
+      },
+      {
+        "path": "YangMillsUniqueness/Geometry/ClosedGroupPoints.lean",
+        "adapted_sha256": "8fedf1d5841d148afe8f84bc403c44ad4ea0d75615d30c4018d556c6d6354f64",
+        "sources": [
+          {
+            "path": "YM/Gauge/MatrixGroup.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/MatrixGroup.lean",
+            "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8"
+          }
+        ],
+        "method": "Adapted to real MatrixFiber, actual closed orthogonal group points, Lie-subspace coordinates and Lean 4.24.0 APIs. The slice, inverse identities, nearest-point uniqueness and tangent derivative are proved locally."
+      },
+      {
+        "path": "YangMillsUniqueness/Geometry/ClosedGroupNearest.lean",
+        "adapted_sha256": "7c0ad98331f5ccf3719588312cf3e5c6f56d0f3acf0799cc7cc8a10c4bbd2368",
+        "sources": [
+          {
+            "path": "YM/Gauge/Nearest.lean",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Gauge/Nearest.lean",
+            "sha256": "b31502d0abc8d7dfa4d3205bf8329dc56a831df34eb73ab025505d645911b0d4"
+          }
+        ],
+        "method": "Adapted to real MatrixFiber, actual closed orthogonal group points, Lie-subspace coordinates and Lean 4.24.0 APIs. The slice, inverse identities, nearest-point uniqueness and tangent derivative are proved locally."
+      }
+    ],
+    "review_record": "OPENAI_YM_REUSE.md",
+    "review_date": "2026-11-11",
+    "local_extensions": [
+      "YangMillsUniqueness/Geometry/ClosedGroupProjection.lean",
+      "YangMillsUniqueness/Geometry/ClosedGroupSmoothProjection.lean",
+      "YangMillsUniqueness/Spatial/WeakChainData.lean",
+      "YangMillsUniqueness/Spatial/WeakChainRule.lean",
+      "YangMillsUniqueness/Spatial/WeakClosedGroupTangent.lean",
+      "YangMillsUniqueness/Gauge/ClosedGroupCoulomb.lean",
+      "YangMillsUniqueness/Geometry/ClosedGroupSecants.lean",
+      "YangMillsUniqueness/Analysis/LpClosedGroupTangent.lean",
+      "YangMillsUniqueness/Analysis/TemporalGaugeLie.lean",
+      "YangMillsUniqueness/Analysis/ClosedGroupLogarithmLp.lean",
+      "YangMillsUniqueness/Analysis/TemporalGaugeGenerator.lean",
+      "YangMillsUniqueness/Analysis/ClosedGroupTemporalLimit.lean"
+    ]
+  },
+  "bochner_primitive_derivative": {
+    "source_repository": "https://github.com/leanprover-community/mathlib4",
+    "commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "source_path": "Mathlib/MeasureTheory/Integral/IntervalIntegral/LebesgueDifferentiationThm.lean",
+    "source_sha256": "f916f95b815c2d80a11134fccbba02e815e483a8ca0262de3581f2dd31533ecb",
+    "adapted_path": "YangMillsUniqueness/Analysis/BochnerPrimitiveDerivative.lean",
+    "adapted_sha256": "2764b6803789332571be168e1e3acc72b5745adf7543076e253c18882b54097d",
+    "license": "Apache-2.0",
+    "license_copy": "third_party_licenses/Mathlib-Apache-2.0.txt",
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "changes": "Generalized the scalar interval Vitali-average proof to a complete real normed space; added strong derivative identification for the actual L2 Bochner primitive.",
+    "review_date": "2026-11-11"
+  },
+  "carleson_singular_integral_adaptation": {
+    "repository": "https://github.com/fpvandoorn/carleson",
+    "commit": "5441a784bb4919642e8eb6c56b6af3b21cffd3f5",
+    "license_copy": "third_party_licenses/Carleson-Apache-2.0.txt",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "modules": [
+      {
+        "source_path": "Carleson/Calculations.lean",
+        "source_sha256": "bfbe08233dc5848ea543deffa4e7637db64c08b641be4e45b88345aefaf54321",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/Calculations.lean",
+        "adapted_sha256": "1985f6d402a123c4513ba1d787bcdc7375fa56f348b77de5b5fb099fb7811d50"
+      },
+      {
+        "source_path": "Carleson/Defs.lean",
+        "source_sha256": "519a827357996a8f3d1ae403fdc6e54fb84c3090a447cd2ceace81c2e3f20bff",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/Defs.lean",
+        "adapted_sha256": "d51575386287d5ae942133528601a5d6cbfc4d3ef329d5ad800cad2047d275d1"
+      },
+      {
+        "source_path": "Carleson/DoublingMeasure.lean",
+        "source_sha256": "2110c5b5fc70e57ab51a130cc12017a23f1765cb53ff04ed5c879285800564c4",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/DoublingMeasure.lean",
+        "adapted_sha256": "052010c0c82e08253e651486b386bf64975bd18b8eca017163740fcd24cbdef2"
+      },
+      {
+        "source_path": "Carleson/ProofData.lean",
+        "source_sha256": "af9ac0bec1dc91b50ac0b96af74adb13011664bacee0d912598981bf67d6ef30",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ProofData.lean",
+        "adapted_sha256": "41aaef84720fa47e7c033cb05fe0f813bc6cf447f43d45ae72fc699855ebedab"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/Analysis/Normed/Group/Basic.lean",
+        "source_sha256": "cfee673413b17a23cd15983980f254697c63c0a5cb504e0c5deda44aeb969afe",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/Analysis/Normed/Group/Basic.lean",
+        "adapted_sha256": "cfee673413b17a23cd15983980f254697c63c0a5cb504e0c5deda44aeb969afe"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/Annulus.lean",
+        "source_sha256": "91d0880f222b2ed90a9bc52d5401ba500ec5134e007d2d59fb19bc26b42510c4",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/Annulus.lean",
+        "adapted_sha256": "49c47823222c720d5e2b534bf8cb1fdd4fdf09a56c593cc879c1e784839f6dd9"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/BoundedFiniteSupport.lean",
+        "source_sha256": "e3893860978c019b9d629f8f0671faf082985e8c94906bc6da94695b88d25ccd",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/BoundedFiniteSupport.lean",
+        "adapted_sha256": "e3893860978c019b9d629f8f0671faf082985e8c94906bc6da94695b88d25ccd"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/CoveredByBalls.lean",
+        "source_sha256": "99475cf2fc2bc45b83f35e619c7e09f09fbe6722d9f6b1886f24eb37a5dc4b36",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/CoveredByBalls.lean",
+        "adapted_sha256": "6da1fa448fdb9d9a0c67ab4633a89977b537dd782a8984c643966cf054a5d725"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/Data/ENNReal.lean",
+        "source_sha256": "34a33ba4fcd3e4dfeeae6ec214b43af29058ac37f39ad17b7f050a67bcef0741",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/Data/ENNReal.lean",
+        "adapted_sha256": "34a33ba4fcd3e4dfeeae6ec214b43af29058ac37f39ad17b7f050a67bcef0741"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/ENorm.lean",
+        "source_sha256": "66661abb53c87da963bb5a8c7b6f9d84253f5a1affaffe369335626c4514dbbe",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/ENorm.lean",
+        "adapted_sha256": "66661abb53c87da963bb5a8c7b6f9d84253f5a1affaffe369335626c4514dbbe"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/HardyLittlewood.lean",
+        "source_sha256": "e0af040376a090166f8b3d9f398020a63f3e5d9a31b8ad7b1a23e642a91d53cc",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/HardyLittlewood.lean",
+        "adapted_sha256": "2216c10ce36f60eab3382e4499d89a7ba5a2ab7b10cfc142dda742d79faa253b"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/Interval.lean",
+        "source_sha256": "6a3ea0239e97af81e1649d73ef375322180b1c8585b8bcb8e2e3190ded8d4096",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/Interval.lean",
+        "adapted_sha256": "6a3ea0239e97af81e1649d73ef375322180b1c8585b8bcb8e2e3190ded8d4096"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/MeasureTheory/Integral/Average.lean",
+        "source_sha256": "0f1af734568f5eca2b5b28690e0a4946fd90f6d570151e6eb1bcd3494e44f6c8",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/MeasureTheory/Integral/Average.lean",
+        "adapted_sha256": "0f1af734568f5eca2b5b28690e0a4946fd90f6d570151e6eb1bcd3494e44f6c8"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/MeasureTheory/Integral/IntegrableOn.lean",
+        "source_sha256": "c46b4c81ad1894ee5136f3b0054e73b293ccf254fe011ff28fe4990e6bcb9a29",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/MeasureTheory/Integral/IntegrableOn.lean",
+        "adapted_sha256": "c46b4c81ad1894ee5136f3b0054e73b293ccf254fe011ff28fe4990e6bcb9a29"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/MeasureTheory/Measure/IsDoubling.lean",
+        "source_sha256": "ede19f38db94c63a7a5fa6aa47216a7181b1574f0edd6f02154bc853917596ac",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/MeasureTheory/Measure/IsDoubling.lean",
+        "adapted_sha256": "1e30f8fb0dac5d865bf5d208016c8030027914c6d308bf6f15184d404c145e40"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/MeasureTheory/Measure/NNReal.lean",
+        "source_sha256": "00f415e7906b3fb68bd4319147edd540bcd66d57182990deebead92411df05c0",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/MeasureTheory/Measure/NNReal.lean",
+        "adapted_sha256": "00f415e7906b3fb68bd4319147edd540bcd66d57182990deebead92411df05c0"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/Misc.lean",
+        "source_sha256": "0dbed9739a78eb03995c15d5c0bf14a4e2d97bcfd4df8ae3320a4383b1d77d90",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/Misc.lean",
+        "adapted_sha256": "2b3147caaba6735485cde75ad5a3b16ada9e88f2fd1dad3db1400d2ba1145a6e"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/RealInterpolation/InterpolatedExponents.lean",
+        "source_sha256": "37895c2c2ec733f3edfaac1fff4fe6a4935954da211aebb6c4583161fd41fb23",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/RealInterpolation/InterpolatedExponents.lean",
+        "adapted_sha256": "f2276242ef2803e6dede204b35424dd17f670981f7da374f35ab74214d640cdb"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/RealInterpolation/Main.lean",
+        "source_sha256": "acc26f80cacd27e414a12718ad6bc9692cfad3977b07ca35a5d59b004122c2fd",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/RealInterpolation/Main.lean",
+        "adapted_sha256": "17aa18af769a5f6dab26ab252041e6c588dbc9969fe64397dad370e1066bb297"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/RealInterpolation/Minkowski.lean",
+        "source_sha256": "74fafb7435ce18e684d74a0052a91bb56719c174a3114c34d2cb33b5f04dc5cc",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/RealInterpolation/Minkowski.lean",
+        "adapted_sha256": "9132e760a7c7e8d11506b0b83e90598b5a46c3105dc307741801b255d1687b28"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/RealInterpolation/Misc.lean",
+        "source_sha256": "5a970ac6874424287013641205974603ad05e6391498a65e80378bafea8d7b7b",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/RealInterpolation/Misc.lean",
+        "adapted_sha256": "3ba9cfb82ae9099ad7ca6773e95d07359ce6af3e0680479a7adbce9827387d5d"
+      },
+      {
+        "source_path": "Carleson/ToMathlib/WeakType.lean",
+        "source_sha256": "17112c47cc85459e3217295c5000ebb431280f83daa0397f576ab7ba3782ac03",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/ToMathlib/WeakType.lean",
+        "adapted_sha256": "c73b583932b38012f32497c6fab51bcd8eac294972722306af1c98b703d9b2bf"
+      },
+      {
+        "source_path": "Carleson/TwoSidedCarleson/Basic.lean",
+        "source_sha256": "9802740611983882ba6f3dd7b235bab89177eb0b3722d5f963728feb51366aff",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/TwoSidedCarleson/Basic.lean",
+        "adapted_sha256": "9beeea081b8ac7985fb05ef5319f09b743b59419cdac5b377a17a138fb92f466"
+      },
+      {
+        "source_path": "Carleson/TwoSidedCarleson/WeakCalderonZygmund.lean",
+        "source_sha256": "deb3aac3df0893f75fcaf454fa31aaee6e23b4b3eeeb38b0072e397677c5b4ef",
+        "adapted_path": "YangMillsUniqueness/Reuse/Carleson/TwoSidedCarleson/WeakCalderonZygmund.lean",
+        "adapted_sha256": "b765da5dc06d4643a86485c3ceb7db58dd3b63fa90070f1342ced60d4fad7b3e"
+      }
+    ],
+    "lean_toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "modifications": [
+      "Rewrite local imports into YangMillsUniqueness.Reuse.Carleson; retain original definition namespaces.",
+      "Preserve all source copyright and author notices and copy the original Apache-2.0 license.",
+      "Remove all linter suppression settings and nolint attributes; rename unused parameters.",
+      "Replace two unsafe aesop apply rules with safe forward rules. Remove the remaining unsafe finiteness rule and prove its use explicitly by d_ne_top.",
+      "Raise Main interpolation elaboration maxHeartbeats to 2000000; no mathematical assumption changed.",
+      "Replace the covering partition equation-compiler recursion with an explicit well-founded fixpoint and proved unfolding equation, avoiding a generated unsafe recursive helper. The audit mechanism is unchanged."
+    ],
+    "scope": "General real interpolation and bounded weak Calderon-Zygmund proofs. Concrete Newton kernel data and strong L2 premise are proved in separate project modules. No Neumann boundary estimate is imported."
+  },
+  "scope": "Third-party adaptations in the 4.24 baseline. For Lean 4.35, see DEPENDENCY_INVENTORY.json and the repository checksums."
+}

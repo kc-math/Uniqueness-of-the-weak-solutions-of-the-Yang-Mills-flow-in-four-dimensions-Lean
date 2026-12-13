@@ -1,0 +1,23 @@
+-- Prepared endpoint audit. Run only after a successful current 4.35 endpoint build.
+-- This file adds no mathematical declarations and does not refresh release provenance.
+import YangMillsUniqueness
+
+set_option maxHeartbeats 0
+set_option pp.universes true
+set_option pp.explicit true
+set_option pp.fullNames true
+set_option pp.proofs false
+
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.RawFields
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.TimeFields
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.WeakFields
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.FlowFields
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.SourceFields
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.TraceFields
+#print YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.Data
+#check @YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.Data.mk
+#check @YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.coefficient_eq
+#check @YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.weakCurvature_ae_eq
+set_option pp.universes false
+#print axioms YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.coefficient_eq
+#print axioms YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.weakCurvature_ae_eq

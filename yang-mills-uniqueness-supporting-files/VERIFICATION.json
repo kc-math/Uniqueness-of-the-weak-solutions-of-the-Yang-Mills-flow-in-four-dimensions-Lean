@@ -1,0 +1,57 @@
+{
+  "status": "verified_lean_4_35_0_release",
+  "verified_utc": "2026-11-17T07:16:19.780121+00:00",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "scope": "Restricted pre-singular uniqueness for the explicit original coefficient/source/particular-trace class.",
+  "source_file_count": 1405,
+  "dependency_module_count": 1404,
+  "source_lines": 189438,
+  "declaration_count": 43362,
+  "private_declaration_count": 7492,
+  "allowed_foundational_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "full_build_passed": true,
+  "source_and_build_inputs_stable": true,
+  "all_project_declaration_audit_passed": true,
+  "endpoint_audit_passed": true,
+  "original_4_24_sources_preserved": true,
+  "entire_endpoint_source_unchanged": true,
+  "source_snapshot_sha256": "1e3875b577e2e373de7d64c04a1db2d784ddff45e2eebf84698b5f893cce6ba7",
+  "build_inputs_sha256": "b68b2f2bbb1c7de53bbde8c82cf3266718f6b78713b4b5c493dbe75ee5df4d68",
+  "endpoint_theorems": {
+    "YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.coefficient_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "YangMillsUniqueness.Geometry.OriginalRestrictedPreterminalUniqueness.weakCurvature_ae_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "assumption_review": {
+    "reviewed": true,
+    "reviewed_utc": "2026-11-17T07:16:19.780121+00:00",
+    "method": "Endpoint source and printed Data, constructor, and theorem types reviewed; entire endpoint source byte-identical to frozen Lean 4.24 baseline.",
+    "explicit_inputs": "Each flow has its own given smooth positive-time Yang-Mills source, fixed proper H1 gauge, and particular same-gauge strong-H1 gauge/connection trace sequence, together with the original coefficient time regularity and weak flow equation.",
+    "conclusion": "Physical coefficients equal in intrinsic L2 for every 0 <= t < T; supplied weak curvatures equal in intrinsic L2 for almost every t in [0,T).",
+    "derived_not_input": [
+      "curvature continuity",
+      "constructed temporal model and witness",
+      "energy and comparison estimates"
+    ]
+  },
+  "evidence": {
+    "inventory": "DEPENDENCY_INVENTORY.json",
+    "endpoint_audit_program": "Lean435EndpointAudit.lean",
+    "project_audit_program": "Lean435ProjectAudit.lean",
+    "checksums": "../SHA256SUMS"
+  },
+  "limits": "Axiom and compilation checks validate the stated formal theorem. The source, fixed gauge and particular trace sequence are hypotheses of the encoded class; universal realization from raw weak-flow assumptions is not asserted.",
+  "publication_note": "The release summary retains the original audit results. The evidence list points to the published audit programs and inventory. Machine-specific logs and build caches are omitted."
+}
